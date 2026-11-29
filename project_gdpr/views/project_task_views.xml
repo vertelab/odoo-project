@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        GDPR tab on the task form.
+
+        The tab is visible to everyone who can see a task: the link is not a
+        secret, and hiding it would make the gap harder to close. Only GDPR
+        officers can change the inventory, since the inventory itself is
+        officer-writable.
+    -->
+    <record id="view_task_form_gdpr" model="ir.ui.view">
+        <field name="name">project.task.form.gdpr</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_task_form2"/>
+        <field name="arch" type="xml">
+            <page name="description_page" position="after">
+                <page name="gdpr" string="GDPR">
+                    <group>
+                        <field name="gdpr_inventory_id"
+                               options="{'no_create': True}"
+                               groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager"/>
+                        <field name="gdpr_inventory_id"
+                               readonly="1"
+                               invisible="gdpr_inventory_id"
+                               groups="!gdpr_inventory.group_gdpr_officer,!gdpr_inventory.group_gdpr_manager"/>
+                        <field name="gdpr_holds_personal_data"/>
+                    </group>
+                    <div class="alert alert-warning" role="alert"
+                         invisible="gdpr_inventory_id or not gdpr_holds_personal_data"
+                         groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager">
+                        This task holds personal data but no inventory covers it.
+                        Link it to the processing activity that justifies it.
+                    </div>
+                    <div class="alert alert-info" role="alert"
+                         invisible="not parent_id or gdpr_inventory_id"
+                         groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager">
+                        This sub-task has no inventory of its own. It is not
+                        covered by its parent: link it here if it describes
+                        another person, or accept the parent's coverage.
+                    </div>
+                </page>
+            </page>
+        </field>
+    </record>
+
+    <!--
+        The uncovered tasks are found from the GDPR side, not from the task
+        list: the officer is the one who closes the gap, and the task list is
+        the project user's tool.
+    -->
+    <record id="view_task_list_gdpr" model="ir.ui.view">
+        <field name="name">project.task.list.gdpr</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_task_tree2"/>
+        <field name="arch" type="xml">
+            <list position="inside">
+                <field name="gdpr_inventory_id" optional="hide"/>
+            </list>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Task linkage on the inventory: a stat button and a tab.
+
+        The tab is what makes the second direction of the link reachable — a
+        task is found from the inventory that covers it, not only the other
+        way round.
+    -->
+    <record id="view_gdpr_inventory_form_project" model="ir.ui.view">
+        <field name="name">gdpr.inventory.form.project</field>
+        <field name="model">gdpr.inventory</field>
+        <field name="inherit_id" ref="gdpr_inventory.view_gdpr_inventory_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='buttons']" position="inside">
+                <button class="oe_inline oe_stat_button"
+                        name="action_view_tasks" type="object"
+                        icon="fa-tasks" invisible="not task_count">
+                    <field string="Tasks" name="task_count" widget="statinfo"/>
+                </button>
+            </xpath>
+            <xpath expr="//page[@name='article_30']" position="after">
+                <page name="tasks" string="Tasks"
+                      invisible="not task_count and inventory_model.model != 'project.task'">
+                    <group>
+                        <field name="description_classified"/>
+                        <field name="inventory_model" invisible="1"/>
+                    </group>
+                    <field name="task_ids">
+                        <list>
+                            <field name="name"/>
+                            <field name="project_id"/>
+                            <field name="partner_id"/>
+                            <field name="state" widget="badge"/>
+                            <field name="parent_id"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!--
+        The uncovered-task lists. They live on the GDPR side because the officer
+        is the one who closes the gap; the project user's task list is not the
+        place to nag.
+    -->
+    <record id="action_gdpr_uncovered_tasks" model="ir.actions.server">
+        <field name="name">Tasks without a covering inventory</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="state">code</field>
+        <field name="code">action = model._gdpr_uncovered_action()</field>
+        <field name="groups_id" eval="[(4, ref('gdpr_inventory.group_gdpr_officer')), (4, ref('gdpr_inventory.group_gdpr_manager'))]"/>
+    </record>
+
+    <record id="action_gdpr_uncovered_subtasks" model="ir.actions.server">
+        <field name="name">Sub-tasks without their own inventory</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="state">code</field>
+        <field name="code">action = model._gdpr_uncovered_subtask_action()</field>
+        <field name="groups_id" eval="[(4, ref('gdpr_inventory.group_gdpr_officer')), (4, ref('gdpr_inventory.group_gdpr_manager'))]"/>
+    </record>
+
+    <record id="action_gdpr_unclassified_freetext" model="ir.actions.server">
+        <field name="name">Tasks with unclassified free text</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="state">code</field>
+        <field name="code">action = model._gdpr_unclassified_freetext_action()</field>
+        <field name="groups_id" eval="[(4, ref('gdpr_inventory.group_gdpr_officer')), (4, ref('gdpr_inventory.group_gdpr_manager'))]"/>
+    </record>
+
+    <menuitem id="menu_gdpr_project"
+              name="Project Data"
+              parent="gdpr_inventory.menu_gdpr"
+              sequence="50"
+              groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager"/>
+
+    <menuitem id="menu_gdpr_uncovered_tasks"
+              action="action_gdpr_uncovered_tasks"
+              parent="menu_gdpr_project"
+              sequence="10"
+              groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager"/>
+
+    <menuitem id="menu_gdpr_uncovered_subtasks"
+              action="action_gdpr_uncovered_subtasks"
+              parent="menu_gdpr_project"
+              sequence="20"
+              groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager"/>
+
+    <menuitem id="menu_gdpr_unclassified_freetext"
+              action="action_gdpr_unclassified_freetext"
+              parent="menu_gdpr_project"
+              sequence="30"
+              groups="gdpr_inventory.group_gdpr_officer,gdpr_inventory.group_gdpr_manager"/>
+</odoo>
