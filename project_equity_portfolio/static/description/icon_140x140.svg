@@ -8,11 +8,10 @@
    version="1.1"
    id="SVGRoot"
    sodipodi:docname="icon_140x140.svg"
-   inkscape:export-filename="/usr/share/odoo-account/account_admin_rights/static/description/icon.png"
+   inkscape:export-filename="/usr/share/odoo-project/project_equity_portfolio/static/description/icon.png"
    inkscape:export-xdpi="92"
    inkscape:export-ydpi="92"
-   inkscape:version="1.3.2 (1:1.3.2+202404261509+091e20ef0f)"
-   xml:space="preserve"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -20,47 +19,62 @@
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/"><defs
-     id="defs3475"><linearGradient
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs3475">
+    <linearGradient
        id="linearGradient-1"
        y2="145.47549"
        x2="79.832405"
        y1="-2.9184923"
        x1="66.881187"
        gradientTransform="scale(1.7597466,0.56826363)"
-       gradientUnits="userSpaceOnUse"><stop
+       gradientUnits="userSpaceOnUse">
+      <stop
          id="stop833"
          offset="0%"
-         stop-color="#222357" /><stop
+         stop-color="#222357" />
+      <stop
          id="stop835"
          offset="100%"
-         stop-color="#254AA5" /></linearGradient></defs><sodipodi:namedview
+         stop-color="#254AA5" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
      id="base"
      pagecolor="#ffffff"
      bordercolor="#666666"
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="8.4852811"
-     inkscape:cy="-31.466251"
+     inkscape:zoom="1"
+     inkscape:cx="9.5"
+     inkscape:cy="-30.5"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="1452"
-     inkscape:window-height="1214"
-     inkscape:window-x="26"
-     inkscape:window-y="23"
+     inkscape:window-width="1128"
+     inkscape:window-height="962"
+     inkscape:window-x="390"
+     inkscape:window-y="71"
      inkscape:window-maximized="0"
-     inkscape:showpageshadow="2"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1" /><metadata
-     id="metadata3478"><rdf:RDF><cc:Work
-         rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title /></cc:Work></rdf:RDF></metadata><g
+     inkscape:pagecheckerboard="0" />
+  <metadata
+     id="metadata3478">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><image
+     id="layer1">
+    <image
        y="0.16666651"
        x="-1.5733948"
        id="image2788"
@@ -68,23 +82,23 @@
        preserveAspectRatio="none"
        height="143.54277"
        width="145.39145"
-       style="stroke-width:4.60939169" /><text
+       style="stroke-width:4.60939169" />
+    <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:29.3333px;line-height:125%;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="70.519753"
-       y="94.392151"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:24.25px;line-height:125%;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="70.0"
+       y="81.734192"
        id="text2035"
        inkscape:export-xdpi="92"
-       inkscape:export-ydpi="92"><tspan
-         sodipodi:role="line"
-         x="70.519753"
-         y="94.392151"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:29.3333px;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke-width:1px"
-         id="tspan833">Lawyer</tspan></text><image
-       width="47"
-       height="38"
+       inkscape:export-ydpi="92"><tspan sodipodi:role="line" x="70.0" y="65.75" style="font-size:24.25px;text-anchor:middle;fill:#ffffff">Project</tspan><tspan sodipodi:role="line" x="70.0" y="94.85" style="font-size:24.25px;text-anchor:middle;fill:#ffffff">Equity</tspan><tspan sodipodi:role="line" x="70.0" y="123.95" style="font-size:24.25px;text-anchor:middle;fill:#ffffff">Portfolio</tspan></text>
+    <image
+       width="29.0"
+       height="29.0"
        preserveAspectRatio="none"
-       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAAmCAYAAABUKMJkAAAABHNCSVQICAgIfAhkiAAAA9VJREFU&#10;WIXNmFuoVVUUhr95kCNYJpQolZJRZJQSIieCKMGIKIkUAoVeulhI0Usg9hTSS4RBB8oHowgSuj2k&#10;IhFGYRBdTYuIMDGji8csT5ZonYPH/fWw1s51pnvtudbeC+1/WnuPf4zxz7HmbQ1oGOoC9RV1RJ1Q&#10;D6mb1YVN52oU6mp13M4YVx9sMl9IiJkCPAQsBgYSsQaBVQleC3gDGE/EagF7gE0hhIkEtzPU4ZIq&#10;ni0Md9OXqvxhYFZPI28Gv4UQZpcZU1PhYMNi6qJr/pT4h4GR5rTUwkievxRdpw38t2gvSXDnATur&#10;xAMElgI/JDgjPS/WulA/rbgIPzsrgnJRy9R16pUJ3pD6T0L4mHp9Is4C9XF1ab/C16itPPEf6twE&#10;//ac1wlH1WUJ/2vUEzm/pd7dq/CZ6mgk4NUKfrPVg5HfiFq65RV8d0R+P6nn9SJ+Y4fqnVJvrOC7&#10;N/L7roLPnYW3XMSTdYUvVE92fPm6S+26xdYVrw6q+0ry/a3OqyP+/YJzSz0QBby/YfFrI36c782q&#10;wldEjh+o8812ijYOqRc0Id5sjfxZ4P6lzlG/jgp4c0r4VHV/wWlCXZTbNkSCnm5I/IsRd13+/y1O&#10;XgN77DZdzfbXIjYVbDPUXwu2MUv2/qri1cV5gdrYr04t2LdEcTp/D6gXq8cKxKPqrIizOgq2tU/x&#10;HxY4LXV5ZL/CyQffYXVGp0AvRwkf68AZUHdHCW/tRby6KuK8VzLApyLeMzFhyGwPb2OvOlgS7CYn&#10;z8VvzC5vlcWr09QfC/aTlnzjqtPNDrk2xtWr2sagfhRVM3WMvx6Je7Sm+PWRfWMi370Rf3vbcE9k&#10;eKdboNznMk/fQVSPqBdWEa/OjXxH1ZmJfAPq51GBb5sCrC3ygG3qktQAgB3Aivz5IuABYEMFv0eA&#10;aYXf24Fr1ZTfW8BQ/hyAtVjeqqiLl9pZEpXf1lC+XwaALytUqwqqxmkq31cDwDDZdOkHvwObK3Jf&#10;AI73mU/g2exJX+vj9U2od02KnN5t7rPz9bcqni8GGzTrJ9YNeFxdeUZZqh1Sa6y/3lrqc3a646gr&#10;Lb9XF3FK3Wr7sOhBfM67Tn3XdNFaZrfMSefPGa2KfFRLgDuARcClZH3IY8D3wCfAlhDCgU6C2uKB&#10;+YW/9oUQ5nfhXw0sB24ALgemA2PAz8Bu4G3g4xBCv2szjaqV7xepjtn/GlO6GdXzgSeo1uIuIm6R&#10;zFF31vBvt7jXhxBO1PA7DbMd6Fyi69mRanEfIbu3nCuMhhBKL22pqfBtw2Lqomv+lPjVwC6yOXg2&#10;0QK+yPOX4l+INR8AL2lSUAAAAABJRU5ErkJggg==&#10;"
-       id="image1"
-       x="9.1898775"
-       y="20.310717" /></g></svg>
+       style="stroke-width:1.14035;image-rendering:optimizeQuality"
+       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAADXElEQVR4nO3ZX6ilUxjH8c8ep6Ez/jU6GqPE1PhTKBHTKDLlX7lBYfLnQowLTVIT+TsKES64QDKjRJoSU8hEHVwYVzOZNGVKOP6kiSknY5AZjotnl9077373et/1nrN30/ne7bXWs5712++71nqe5+1MTU05FFgw7AW0xbyQUWNeyCxyDj7EkjpGoybkOLyFS7ENK1INR0nIGN7EKd3fJ+IT3JZiPEpCnsIlhbbD8TJewsIq41ERshp3V/Svwcc4od+AURByNjYkjFupYt8MW8hibMZ44vilmMS5xY5hClmA17Gspt04HiybbFg8iisb2l5cbBiWkKtxX4b978WGYQg5A6+ikzHH+8WGuRZytNjcR2XM8SMeKjbOpZAOXsFpGXPsxw34pdhRR8jxGQsg/sVrM+e4C1vLOlKFnISdEkKFPlyGhxvY9fIGXuzXmSLkCBGRTohQ4SNxMaVycncRh9WwKfIFbq8akCLkeZzX8/tC7MCqBNtFeFeE502ZxjX4o2rQICFrcWtJ+wQ+wL0Vth1sxJkDfFQx0/X/9aCBVUJW4pmK/jE8KV6bRSX963D9oAUM4DFxXA+k06eutQTbpe+FXeLxf9n9vUo8sbFE+zImcTn+SRlc9kQWin+hzoY+HZ/hKnHCbZIn4ntxXySJ0MfZ/Wrkyj0ci3fEMZ2zuf8S982eOkZlT+SmjEV0cBb2itOmCWtFAlWLMiETDRfQyzE4Et/UtHtNWrZ4EGVCPm8yUQljImn6KnH8DtzR1FmZkOfE+d0Wy/ET/q4Y86s49f5s6qRMyGYRilQ5rstSHMDukr5/cSO+zXHQ70LcIC7E73ImLzAuIujiq/YItuROXnWzbxcx1mSuk4K/5eIQmMF7eLytiavYgyvwbBvOelgm4qdbxKuVTUr0e0BUAVdjXxtOu6wXm7wV6mSIm8SrNt2C340i2GyNujn7LpFz5xwCOyVW2OvQpPjwsyj9v93Adp9IzFqnaRVlRgR290jfrDPi4Pitoc9KcstBT+MiA9LQLg/g00x/fWmjrrVVfF2qiqm24IkWfPWlrQLdNE4V1fUiu0XCNau0XWm8GXf6f9/sx/lauvSqmI2S6Qu4QFx21+GHWfBxEDl5dRXbxNeoOWPYn95aY17IqHHICPkP+7aJ+r6ID+gAAAAASUVORK5CYII="
+       id="image2838"
+       x="7"
+       y="9.5" />
+  </g>
+</svg>
