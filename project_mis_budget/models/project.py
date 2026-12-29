@@ -9,7 +9,10 @@ class Project(models.Model):
     budget_id = fields.Many2one(comodel_name='mis.budget.by.account', string="Budget",
                                 help="Budget tied to this project")
 
-    is_kpi_budget = fields.Boolean(string='KPI Budget',
+    # Två fält med samma label ("KPI Budget") gav varningen
+    # "Two fields (kpi_budget_id, is_kpi_budget) have the same label".
+    # De betyder olika saker: en växel och en koppling.
+    is_kpi_budget = fields.Boolean(string='Use KPI Budget',
                                    help="Using KPI Budget on project to construct a new complex MIS-budget")
     kpi_budget_id = fields.Many2one(comodel_name='mis.budget', string="KPI Budget",
                                     help="KPI Budget tied to this project")
